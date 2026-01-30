@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<types>
 <!-- AJs Weapons -->
 	<!-- CDAJ Ammo -->
     <type name="AJW_Ammo_8mm">
@@ -20,7 +19,7 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Ammo_762x25">
-        <nominal>12</nominal>
+        <nominal>15</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>10</min>
@@ -37,12 +36,12 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Ammo_300WM">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
-        <quantmin>10</quantmin>
-        <quantmax>50</quantmax>
+        <quantmin>2</quantmin>
+        <quantmax>7</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
@@ -51,12 +50,12 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_Ammo_338">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
-        <quantmin>10</quantmin>
-        <quantmax>50</quantmax>
+        <quantmin>2</quantmin>
+        <quantmax>7</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="clothes" />
@@ -65,12 +64,12 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_AmmoBox_338mm_10Rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
+        <quantmin>2</quantmin>
+        <quantmax>7</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="clothes" />
@@ -93,10 +92,10 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_AKS74U_Black">
-        <nominal>18</nominal>
+        <nominal>6</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>9</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -120,10 +119,10 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_SVD_Rattle">
-        <nominal>0</nominal>
+        <nominal>6</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>0</min>
+        <min>2</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -133,10 +132,10 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_DWX">
-        <nominal>16</nominal>
+        <nominal>6</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>8</min>
+        <min>2</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -162,10 +161,10 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_AK74M_Black">
-        <nominal>30</nominal>
+        <nominal>6</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
-        <min>15</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -176,10 +175,10 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_AK101_Black">
-        <nominal>10</nominal>
+        <nominal>5</nominal>
         <lifetime>28800</lifetime>
         <restock>3600</restock>
-        <min>6</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -190,10 +189,10 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_AK102_Black">
-        <nominal>10</nominal>
+        <nominal>5</nominal>
         <lifetime>28800</lifetime>
         <restock>3600</restock>
-        <min>6</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -205,10 +204,10 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_AK103_Black">
-        <nominal>15</nominal>
+        <nominal>5</nominal>
         <lifetime>28800</lifetime>
         <restock>3600</restock>
-        <min>6</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -219,10 +218,10 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_AK104_Black">
-        <nominal>15</nominal>
+        <nominal>5</nominal>
         <lifetime>28800</lifetime>
         <restock>3600</restock>
-        <min>6</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -232,10 +231,10 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_AK105_Black">
-        <nominal>15</nominal>
+        <nominal>5</nominal>
         <lifetime>28800</lifetime>
         <restock>3600</restock>
-        <min>6</min>
+        <min>3</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -245,10 +244,10 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_Vityaz_Black">
-        <nominal>25</nominal>
+        <nominal>20</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>14</min>
+        <min>10</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
@@ -258,10 +257,10 @@
         <value name="Tier1"/>
     </type>
     <type name="AJW_Deagle_Black">
-        <nominal>24</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>15</min>
+        <min>5</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -312,111 +311,143 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_M4A1_FDE">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>0</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_M4A1_Rattle">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>0</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_M4A1_AOR2">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>0</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_M4A1">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>0</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_M4A1_10">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>0</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_M4A1_10_FDE">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>0</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="weapons" />
-        <usage name="Underground"/>
-        <value name="Tier4"/>
-    </type>
-    <type name="AJW_M4A1_10_Rattle">
-        <nominal>0</nominal>
-        <lifetime>2700</lifetime>
-        <restock>360</restock>
-        <min>0</min>
-        <quantmin>-1</quantmin>
-        <quantmax>-1</quantmax>
-        <cost>100</cost>
-        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="weapons" />
-        <usage name="Underground"/>
-        <value name="Tier4" />
-    </type>
-    <type name="AJW_M4A1_10_AOR2">
-        <nominal>0</nominal>
-        <lifetime>2700</lifetime>
-        <restock>360</restock>
-        <min>0</min>
+        <min>1</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4" />
+    </type>
+    <type name="AJW_M4A1_10_Rattle">
+        <nominal>5</nominal>
+        <lifetime>2700</lifetime>
+        <restock>360</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4" />
+    </type>
+    <type name="AJW_M4A1_10_AOR2">
+        <nominal>5</nominal>
+        <lifetime>2700</lifetime>
+        <restock>360</restock>
+        <min>1</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_AWM_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -426,10 +457,13 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Underground"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_AWM_AOR2">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -439,10 +473,13 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Underground"/>
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_PKM">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -452,10 +489,13 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Underground"/>
-        <value name="Tier4" />
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
     </type>
     <type name="AJW_PKM_Worn">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -465,10 +505,13 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Underground"/>
-        <value name="Tier4" />
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
     </type>
     <type name="AJW_PKM_WL_Painted">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -478,10 +521,13 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Underground"/>
-        <value name="Tier4" />
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -491,10 +537,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
+        <usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -504,10 +555,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Rattlecan">
-        <nominal>0</nominal>
+        <nominal>1</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -517,10 +573,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Black">
-        <nominal>0</nominal>
+        <nominal>1</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -530,6 +591,11 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_ACR_Black">
@@ -542,8 +608,15 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier3"/>
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_ACR_Tan">
         <nominal>13</nominal>
@@ -555,9 +628,15 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier2" />
-        <value name="Tier3"/>
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_ACR_RG">
         <nominal>13</nominal>
@@ -569,12 +648,18 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier2" />
-        <value name="Tier3"/>
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_M1897Trench">
-        <nominal>25</nominal>
+        <nominal>30</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>15</min>
@@ -591,21 +676,21 @@
         <value name="Tier1" />
     </type>
     <type name="AJW_R700">
-        <nominal>20</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>12</min>
+        <min>0</min>
         <quantmin>100</quantmin>
         <quantmax>100</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
-        <usage name="Police"/>
-        <usage name="Farm"/>
-        <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
+        <usage name="Underground"/>
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
     </type>
     <type name="AJW_Gewehr43_Wood">
         <nominal>15</nominal>
@@ -621,13 +706,15 @@
         <usage name="Farm"/>
         <usage name="Town"/>
         <usage name="Village"/>
+		<usage name="Hunting"/>
         <value name="Tier1" />
+		<value name="Tier2" />
     </type>
     <type name="AJW_SV98">
-        <nominal>16</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
-        <min>9</min>
+        <min>2</min>
         <quantmin>-1</quantmin>
         <quantmax>-1</quantmax>
         <cost>100</cost>
@@ -638,7 +725,7 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_DMK12_Black">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -647,8 +734,16 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Underground"/>
-        <value name="Tier4" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_DMK12_FDE">
         <nominal>0</nominal>
@@ -660,8 +755,16 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
-        <usage name="Underground"/>
-        <value name="Tier4" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Kimber1911">
         <nominal>25</nominal>
@@ -675,6 +778,8 @@
         <category name="weapons" />
         <usage name="Military"/>
         <value name="Tier1" />
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_CZP09_OD">
         <nominal>0</nominal>
@@ -702,9 +807,14 @@
         <category name="weapons" />
         <usage name="Military"/>
         <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
-        <value name="Tier2" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_EVO3_Grey">
         <nominal>12</nominal>
@@ -718,8 +828,14 @@
         <category name="weapons" />
         <usage name="Military"/>
         <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_EVO3_FDE">
         <nominal>12</nominal>
@@ -733,8 +849,14 @@
         <category name="weapons" />
         <usage name="Military"/>
         <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_MarlinTactical_Black">
         <nominal>18</nominal>
@@ -746,10 +868,15 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
         <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
     </type>
     <type name="AJW_AK5C_Green">
         <nominal>16</nominal>
@@ -762,7 +889,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_AK5C_KHK">
         <nominal>6</nominal>
@@ -775,7 +910,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_AK5C_Black">
         <nominal>16</nominal>
@@ -788,7 +931,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_K98_Standard">
         <nominal>18</nominal>
@@ -800,11 +951,16 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
         <usage name="Town"/>
-        <usage name="Village"/>
-        <usage name="Hunting"/>
-        <value name="Tier1" />
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_K98_BlackTie">
         <nominal>5</nominal>
@@ -816,9 +972,16 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <usage name="Town"/>
-        <value name="Tier1" />
+		<usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_K98_Tac_Wood">
         <nominal>14</nominal>
@@ -831,9 +994,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
-        <value name="Tier2"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_K98_Tac_Poly">
         <nominal>9</nominal>
@@ -846,9 +1015,15 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Town"/>
-        <usage name="Village"/>
-        <value name="Tier1" />
-        <value name="Tier2"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_PPSH_Classic">
         <nominal>27</nominal>
@@ -877,8 +1052,29 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
+        <usage name="Military"/>
         <usage name="Underground"/>
-        <value name="Tier4" />
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
+    </type>
+	<type name="AJW_MK14_EBR_SASS_Black">
+        <nominal>0</nominal>
+        <lifetime>2700</lifetime>
+        <restock>360</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
+        <category name="weapons" />
+        <usage name="Military"/>
+        <usage name="Underground"/>
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
     </type>
     <type name="AJW_HKG28_FDE">
         <nominal>0</nominal>
@@ -891,7 +1087,11 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Underground"/>
+        <value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+        <value name="Tier4"/>
     </type>
     <type name="AJW_Beretta92FS_Black">
         <nominal>19</nominal>
@@ -903,11 +1103,18 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
         <value name="Tier1" />
+		<value name="Tier2"/>
     </type>
     <type name="AJW_HK416_14_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -918,10 +1125,11 @@
         <category name="weapons"/>
         <usage name="Military"/>
         <usage name="Police"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_HK416_14_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -932,10 +1140,11 @@
         <category name="weapons"/>
         <usage name="Military"/>
         <usage name="Police"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_HK416_10_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -946,10 +1155,11 @@
         <category name="weapons"/>
         <usage name="Military"/>
         <usage name="Police"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_HK416_10_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -960,10 +1170,11 @@
         <category name="weapons"/>
         <usage name="Military"/>
         <usage name="Police"/>
+		<value name="Tier3"/>
         <value name="Tier4"/>
     </type>
     <type name="AJW_SCARL_TAN">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -973,11 +1184,12 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <usage name="Military"/>
-        <usage name="Convoy"/>
-        <value name="Tier4"/>
+        <usage name="Military"/>
+        <value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_SCARL_Black">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -987,8 +1199,9 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <usage name="Military"/>
-        <usage name="Convoy"/>
-        <value name="Tier4"/>
+        <usage name="Military"/>
+        <value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_SCARH_MCT">
         <nominal>0</nominal>
@@ -1001,6 +1214,7 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="weapons"/>
         <usage name="Underground"/>
+		<usage name="Military"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_SCARH_White">
@@ -1014,6 +1228,7 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="weapons"/>
         <usage name="Underground"/>
+		<usage name="Military"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_SCARH_TAN">
@@ -1027,6 +1242,7 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="weapons"/>
         <usage name="Underground"/>
+		<usage name="Military"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_SCARH_Black">
@@ -1040,6 +1256,7 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0"/>
         <category name="weapons"/>
         <usage name="Underground"/>
+		<usage name="Military"/>
         <value name="Tier4" />
     </type>
     <type name="AJW_MK12_Black">
@@ -1053,7 +1270,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <usage name="Military"/>
-        <value name="Tier1"/>
+		<usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_MK12_FDE">
         <nominal>17</nominal>
@@ -1066,8 +1292,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <usage name="Military"/>
-        <value name="Tier2"/>
-        <value name="Tier3"/>
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_GOL_Magnum_Green">
         <nominal>0</nominal>
@@ -1078,8 +1312,9 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
+        <category name="weapons" />
         <usage name="Underground" />
+		<usage name="Military" />
         <value name="Tier4" />
     </type>
     <type name="AJW_AWM_Green">
@@ -1091,8 +1326,9 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Underground" />
+        <category name="weapons" />
+        <usage name="Military" />
+		<value name="Tier3" />
         <value name="Tier4" />
     </type>
     <type name="AJW_AWM_Gold">
@@ -1104,12 +1340,13 @@
         <quantmax>-1</quantmax>
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
-        <category name="clothes" />
-        <usage name="Underground"/>
+        <category name="weapons" />
+        <usage name="Military" />
+		<value name="Tier3" />
         <value name="Tier4" />
     </type>
     <type name="AJW_M40A3_Green">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1118,12 +1355,13 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier2"/>
-        <value name="Tier3"/>
+        <usage name="Underground" />
+		<usage name="Military" />
+		<value name="Tier3" />
+        <value name="Tier4" />
     </type>
     <type name="AJW_M40A3_Camo">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1132,9 +1370,10 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier2"/>
-        <value name="Tier3"/>
+        <usage name="Underground" />
+		<usage name="Military" />
+		<value name="Tier3" />
+        <value name="Tier4" />
     </type>
     <type name="AJW_CM_TaranTactical_FDE">
         <nominal>18</nominal>
@@ -1147,7 +1386,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier1" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_CM_TaranTactical_Black">
         <nominal>10</nominal>
@@ -1160,8 +1408,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier1" />
-        <value name="Tier2" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+		<value name="Tier1"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
     </type>
     <type name="AJW_M1897_Bayonet">
         <nominal>38</nominal>
@@ -1179,7 +1435,7 @@
     </type>
 	<!-- CDAJ Attachments -->
     <type name="AJW_BD_Car15_Bttstck">
-        <nominal>0</nominal>
+        <nominal>3</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1189,9 +1445,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK74U_HG_B11">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1201,9 +1464,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK74U_HG_Goliaf_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1213,9 +1483,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK74U_HG_Goliaf_Copper">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1225,9 +1502,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK74U_HG_STD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1237,9 +1521,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_74U_PDC_DC">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1249,9 +1540,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_HKERGO">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1261,9 +1559,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Rotor43_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1273,9 +1578,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Rotor43_Suppressor_Rattle">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1285,10 +1597,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SVD_StockAdapt_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1298,10 +1616,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SVD_SAGChassis_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1311,10 +1635,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SVD_SAGChassis_Rattle">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1324,10 +1654,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SCAR_MREX_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1337,10 +1673,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SCAR_MREX_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1350,10 +1692,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SCAR_CASV_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1363,10 +1711,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SCAR_CASV_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1376,10 +1730,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SCAR_PMM_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1389,10 +1749,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SCAR_PMM_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1401,11 +1767,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_B30_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1415,10 +1787,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_B30_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1428,10 +1806,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Bipod_Harris">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1441,10 +1825,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Optic_Leupold_M3A">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1454,10 +1844,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Hexagon_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1467,10 +1863,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Hexagon_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1480,10 +1882,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Hexagon_HG_Red">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1493,10 +1901,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_MagpulL_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1506,10 +1920,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_MagpulL_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1519,10 +1939,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_CMRD_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1532,10 +1958,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_CMRD_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1545,10 +1977,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_AK100_HG">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1558,10 +1996,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_B10_HG_Plastic">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1571,10 +2015,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_B19_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1584,10 +2034,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_B19_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1597,10 +2053,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_MagpulS_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1610,10 +2072,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_MagpulS_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1623,10 +2091,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Shark_HG_Wood">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1635,11 +2109,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_SLR_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1649,10 +2129,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Sport1_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1662,10 +2148,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Sport1_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1675,10 +2167,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Troy_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1688,10 +2186,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_Troy_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1701,10 +2205,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MOE_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1714,10 +2224,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MOE_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1727,10 +2243,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MOE_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1740,10 +2262,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MOE_OD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1753,10 +2281,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_AK12_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1766,10 +2300,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_AK12_Camo">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1779,10 +2319,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_AK12_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1792,10 +2338,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MG47_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1805,10 +2357,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MG47_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1818,10 +2376,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MG47_Red">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1831,10 +2395,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MG47_Brass">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1843,11 +2413,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_MG47_Anared">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1857,10 +2433,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_RK3_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1870,10 +2452,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_RK3_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1883,10 +2471,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_Scorpius_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1896,10 +2490,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_SI_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1909,10 +2509,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_SI_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1922,10 +2528,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_TD_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1935,10 +2547,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_PG_TD_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1948,10 +2566,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Vityaz_DC_SN_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1961,10 +2585,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Vityaz_DC_SN_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1974,10 +2604,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_DC_B33_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1987,10 +2623,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK_DC_B33_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2000,10 +2642,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AK74M_Comp">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2013,10 +2661,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_PBS4_Suppressor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2026,10 +2680,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_PBS1_Suppressor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2039,10 +2699,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Hexagon_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2052,10 +2718,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_DTKP_Suppressor_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2065,10 +2737,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_DTKP_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2078,10 +2756,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_DTK4_Suppressor_MC">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2091,10 +2775,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_DTK4_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2104,10 +2794,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_AK74M_Plastic">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2117,10 +2813,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_AK74M_PT1_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2130,10 +2832,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_AK74M_PT3_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2143,10 +2851,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_BlockII_10_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2156,10 +2870,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_BlockII_10_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2169,10 +2889,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_URX4_10_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2182,10 +2908,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_URX4_10_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2195,10 +2927,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_URGI_10_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2208,10 +2946,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_URGI_10_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2221,10 +2965,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_BlockII_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2234,10 +2984,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_BlockII_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2247,10 +3003,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_STD_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2260,10 +3022,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_STD_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2273,10 +3041,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_STD_HG_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2286,10 +3060,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_LVAW_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2299,10 +3079,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_LVAW_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2312,10 +3098,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_LT_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2325,10 +3117,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_LT_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2338,10 +3136,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_LT_HG_OD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2350,11 +3154,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_LCH_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2364,10 +3174,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_KM_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2377,10 +3193,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_KM_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2389,11 +3211,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_KM_HG_OD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2403,10 +3231,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_KM_HG_AnaRed">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2416,10 +3250,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MAGEXT_TTI_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2429,10 +3269,10 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Underground" />
     </type>
     <type name="AJW_MAGEXT_TTI_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2442,10 +3282,10 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Underground" />
     </type>
     <type name="AJW_MAGEXT_TTI_Red">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2455,10 +3295,10 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Ungerground" />
+        <value name="Underground" />
     </type>
     <type name="AJW_M4_MD_Noveske_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2468,10 +3308,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_MD_Noveske_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2481,10 +3327,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_BCM_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2494,10 +3346,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_BCM_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2507,10 +3365,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_DD_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2520,10 +3384,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_DD_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2533,10 +3403,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_F1_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2546,10 +3422,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_F1_Yellow">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2559,10 +3441,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_F1_Cyan">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2572,10 +3460,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_F1_OD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2585,10 +3479,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_F1_Pink">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2598,10 +3498,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_F1_Red">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2611,10 +3517,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_Hogue_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2624,10 +3536,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_Hogue_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2637,10 +3555,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_MOE_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2649,11 +3573,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_MOE_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2663,10 +3593,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_MOEK2_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2676,10 +3612,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_MOEK2_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2689,10 +3631,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_TD_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2701,11 +3649,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_TD_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2715,10 +3669,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_M4_PG_TD_Red">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2728,10 +3688,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MOE_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2741,10 +3707,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MOE_FG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2754,10 +3726,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AFG_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2766,11 +3744,17 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AFG_FG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2780,10 +3764,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AFG2_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2793,10 +3783,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_AFG2_FG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2806,10 +3802,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Cobra_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2819,10 +3821,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_CQR_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2832,10 +3840,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2845,10 +3859,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_FG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2858,10 +3878,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_HG_STD_Quad_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2871,10 +3897,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_HG_STD_Quad_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2884,10 +3916,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_HG_STD_Quad_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2897,10 +3935,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG10_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2910,10 +3954,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG10_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2923,10 +3973,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG10_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2936,10 +3992,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG10_Rose">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2949,10 +4011,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG14_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2962,10 +4030,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG14_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2975,10 +4049,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG14_Rose">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -2988,10 +4068,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_HK_Geissele_HG14_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3001,10 +4087,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Stark_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3014,10 +4106,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_Buffer_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3027,10 +4125,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_Buffer_AnaRed">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3040,10 +4144,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Stock_STD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3053,10 +4163,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_Collapsible_Open">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3066,10 +4182,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_Collapsible_Closed">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3079,10 +4201,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_Skele">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3092,10 +4220,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_MiniSkele">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3105,10 +4239,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_MCX_Visor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3118,10 +4258,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_AK12_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3131,10 +4277,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_B5_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3144,10 +4296,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_B5_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3157,10 +4315,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_BCM_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3170,10 +4334,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_BCM_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3183,10 +4353,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_CMMG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3196,10 +4372,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_DD_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3209,10 +4391,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_DD_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3222,10 +4410,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_DS150_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3235,10 +4429,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_DS150_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3248,10 +4448,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_BS_FAB_GLC_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3261,10 +4467,16 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_QDSSNT4_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3274,11 +4486,17 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <tag name="shelves"/>
-        <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_QDSSNT4_Suppressor_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3288,11 +4506,17 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <tag name="shelves"/>
-        <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Gemtech_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3302,11 +4526,17 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <tag name="shelves"/>
-        <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Gemtech_Suppressor_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3316,8 +4546,14 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1"/>
         <category name="weapons"/>
         <tag name="shelves"/>
-        <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Surefire_Gunlight_Black">
         <nominal>3</nominal>
@@ -3329,9 +4565,14 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military" />
-        <value name="Tier3" />
-        <value name="Tier4" />
+       <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_Surefire_Gunlight_FDE">
         <nominal>3</nominal>
@@ -3344,8 +4585,13 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier3" />
-        <value name="Tier4" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier2"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_R700_MagpulChassis_Black">
         <nominal>3</nominal>
@@ -3358,7 +4604,6 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Underground"/>
-        <value name="Tier4" />
     </type>
     <type name="AJW_R700_MagpulChassis_OD">
         <nominal>3</nominal>
@@ -3370,8 +4615,13 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier4" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_R700_MagpulChassis_FDE">
         <nominal>3</nominal>
@@ -3383,9 +4633,13 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-        <usage name="Military"/>
-        <value name="Tier3" />
-        <value name="Tier4" />
+        <usage name="Military" />
+		<usage name="Police" />
+		<usage name="Industrial"/>
+		<usage name="Hunting"/>
+		<usage name="Office"/>
+		<value name="Tier3"/>
+		<value name="Tier4"/>
     </type>
     <type name="AJW_SV98_OV_Chassis_FDE">
         <nominal>3</nominal>
@@ -3400,7 +4654,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_SV98_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>3</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3410,11 +4664,9 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military"/>
-        <value name="Tier4" />
-        <value name="Tier3" />
     </type>
     <type name="AJW_EVO3_Stock_Standard_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3426,7 +4678,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_EVO3_Stock_Standard_Grey">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3438,7 +4690,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_EVO3_Stock_Standard_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3450,7 +4702,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_EVO3_Stock_Mini">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3462,7 +4714,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_EVO3_Stock_BufferTube">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3474,7 +4726,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_CZEVO3_Barrel_Long">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3486,7 +4738,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_CZEVO3_Barrel_Micro">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3510,7 +4762,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_M4_URX4_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3522,7 +4774,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_M4_URX4_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3534,7 +4786,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_M4_LVOA_HG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3547,7 +4799,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_M4_LVOA_HG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3560,7 +4812,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_M4_Skele_PGrip">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3573,7 +4825,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_M4_CH_Aero_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3585,7 +4837,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_MOE_FG_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3597,7 +4849,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_MOE_FG_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3609,7 +4861,7 @@
         <usage name="Military"/>
     </type>
     <type name="AJW_M4_CH_Aero_ANred">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3622,7 +4874,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_M4_CH_Aero_Gold">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3635,7 +4887,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_BS_PRS2_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -3649,7 +4901,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_BS_PRS2_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -3663,7 +4915,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_HKG28_BTQD_Suppressor_Tan">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3676,7 +4928,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_HKG28_BTQD_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3689,7 +4941,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_AACSDN_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3702,7 +4954,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_AACSDN_Suppressor_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3715,7 +4967,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SurefireFA762K_Tan_Suppressor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3728,7 +4980,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SurefireFA762K_Black_Suppressor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3741,7 +4993,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_BS_HKG28_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -3755,7 +5007,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_BS_HKG28_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -3769,7 +5021,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SurefireRC2_Tan_Suppressor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3783,7 +5035,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SurefireRC2_Black_Suppressor">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3796,7 +5048,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Osprey_Suppressor_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3810,7 +5062,7 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_Osprey_Suppressor_Black">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>14400</lifetime>
         <restock>3600</restock>
         <min>0</min>
@@ -3824,7 +5076,7 @@
         <value name="Tier3"/>
     </type>
     <type name="AJW_BS_Magpul_MOE_FDE">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -3864,7 +5116,8 @@
         <usage name="Military" />
         <value name="Tier3" />
         <value name="Tier4" />
-    </type><type name="AJW_BS_Magpul_MOE_Grey">
+    </type>
+	<type name="AJW_BS_Magpul_MOE_Grey">
         <nominal>3</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
@@ -3908,7 +5161,7 @@
         <value name="Tier3" />
     </type>
     <type name="AJW_Mag_SVD_10Rnd_Rattle">
-        <nominal>0</nominal>
+        <nominal>25</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -3949,7 +5202,7 @@
         <value name="Tier3" />
     </type>
     <type name="AJW_Mag_PKM_200Rnd">
-        <nominal>0</nominal>
+        <nominal>6</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4016,7 +5269,7 @@
         <value name="Tier4" />
     </type>  
     <type name="AJW_Mag_AKM_Poly_60rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4030,7 +5283,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_AK_6L31_60rnd_Black">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4044,7 +5297,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_AK_6L31_60rnd_MC">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4058,7 +5311,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_AK_6L31_60rnd_ATAC">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4072,7 +5325,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_STANAG_100Rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4085,7 +5338,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_9x39_60Rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4127,7 +5380,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_D60_60Rnd_Black">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4140,7 +5393,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_D60_60Rnd_FDE">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4308,7 +5561,7 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Mag_CZP09_20Rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4370,7 +5623,7 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Mag_PPSH_71rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4412,7 +5665,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_M14_50rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4425,7 +5678,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_FALX_50rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -4466,7 +5719,7 @@
         <value name="Tier3" />
     </type>
     <type name="AJW_Mag_GOL_4rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -4480,7 +5733,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_AWM_Magazine_5rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -4491,10 +5744,11 @@
         <category name="clothes" />
         <usage name="Military" />
         <usage name="Underground" />
+        <value name="Tier3" />
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_545_Promag_73rnd_Black">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4504,6 +5758,7 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
+        <value name="Tier3" />
         <value name="Tier4" />
     </type>
     <type name="AJW_Mag_762_bklt_30rnd">
@@ -4519,6 +5774,7 @@
         <usage name="Military"/>
         <value name="Tier2"/>
         <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_545_PMAG_30rnd_FDE">
         <nominal>16</nominal>
@@ -4533,6 +5789,7 @@
         <usage name="Military"/>
         <value name="Tier2"/>
         <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_545_PMAG_30rnd_Black">
         <nominal>20</nominal>
@@ -4547,6 +5804,7 @@
         <usage name="Military"/>
         <value name="Tier2"/>
         <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_762_PMAG_30rnd_Black">
         <nominal>18</nominal>
@@ -4561,6 +5819,7 @@
         <usage name="Military" />
         <value name="Tier2"/>
         <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_762_PMAG_30rnd_FDE">
         <nominal>14</nominal>
@@ -4575,6 +5834,7 @@
         <usage name="Military" />
         <value name="Tier2"/>
         <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_762_PMAG_30rnd_Banana">
         <nominal>8</nominal>
@@ -4587,11 +5847,12 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier3" />
-        <value name="Tier4" />
+        <value name="Tier2"/>
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_762_X47_50rnd">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4601,7 +5862,8 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="1" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_Vityaz_30Rnd_Black">
         <nominal>12</nominal>
@@ -4614,11 +5876,12 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier3" />
-        <value name="Tier4" />
+        <value name="Tier2"/>
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_Vityaz_30Rnd_FDE">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4628,10 +5891,11 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_Vityaz_PMAG_30Rnd_Black">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4641,10 +5905,11 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_Vityaz_PMAG_30Rnd_FDE">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4654,10 +5919,11 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_Mag_Vityaz_PMAG_30Rnd_Yellow">
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -4667,10 +5933,11 @@
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
         <usage name="Military" />
-        <value name="Tier4" />
+        <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
     <type name="AJW_BD_Car15_Mag_STANAG_30Rnd"> <!-- Staged - not configured for all guns, do not spawn-->
-        <nominal>0</nominal>
+        <nominal>10</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
         <min>0</min>
@@ -4681,6 +5948,7 @@
         <category name="weapons"/>
         <usage name="Military"/>
         <value name="Tier3"/>
+		<value name="Tier4" />
     </type>
 	<!-- CDAJ MELEE -->
     <type name="AJW_M1897_Bayonet">
@@ -4889,7 +6157,6 @@
         <cost>100</cost>
         <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
         <category name="weapons" />
-v
     </type>
     <type name="AJW_Optic_StrikeFire_Black">
         <nominal>8</nominal>
