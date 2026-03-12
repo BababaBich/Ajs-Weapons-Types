@@ -19,7 +19,7 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Ammo_762x25">
-        <nominal>15</nominal>
+        <nominal>25</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>10</min>
@@ -36,7 +36,7 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Ammo_300WM">
-        <nominal>10</nominal>
+        <nominal>20</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -50,7 +50,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_Ammo_338">
-        <nominal>10</nominal>
+        <nominal>20</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -79,7 +79,7 @@
     </type>
 	<!-- CDAJ Weapons -->
     <type name="AJW_Car15_BD">
-        <nominal>6</nominal>
+        <nominal>10</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
         <min>3</min>
@@ -106,7 +106,7 @@
         <value name="Tier2"/>
     </type>
     <type name="AJW_SVD">
-        <nominal>7</nominal>
+        <nominal>15</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
         <min>3</min>
@@ -119,7 +119,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_SVD_Rattle">
-        <nominal>6</nominal>
+        <nominal>10</nominal>
         <lifetime>28800</lifetime>
         <restock>0</restock>
         <min>2</min>
@@ -527,7 +527,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Grey">
-        <nominal>2</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -545,7 +545,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_FDE">
-        <nominal>2</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -563,7 +563,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Rattlecan">
-        <nominal>1</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -581,7 +581,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_MCX_Black">
-        <nominal>1</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -675,6 +675,23 @@
         <usage name="Town"/>
         <value name="Tier1" />
     </type>
+	<type name="AJW_Mossberg590">
+        <nominal>30</nominal>
+        <lifetime>2700</lifetime>
+        <restock>360</restock>
+        <min>15</min>
+        <quantmin>70</quantmin>
+        <quantmax>100</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Farm"/>
+        <usage name="Police"/>
+		<usage name="Industrial"/>
+        <usage name="Village"/>
+        <usage name="Town"/>
+        <value name="Tier1" />
+    </type>
     <type name="AJW_R700">
         <nominal>2</nominal>
         <lifetime>2700</lifetime>
@@ -711,7 +728,7 @@
 		<value name="Tier2" />
     </type>
     <type name="AJW_SV98">
-        <nominal>10</nominal>
+        <nominal>20</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>2</min>
@@ -746,7 +763,7 @@
 		<value name="Tier4"/>
     </type>
     <type name="AJW_DMK12_FDE">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -782,7 +799,7 @@
 		<value name="Tier3"/>
     </type>
     <type name="AJW_CZP09_OD">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1043,7 +1060,7 @@
         <value name="Tier3" />
     </type>
     <type name="AJW_MK14_EBR_SASS_FDE">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1060,7 +1077,7 @@
         <value name="Tier4"/>
     </type>
 	<type name="AJW_MK14_EBR_SASS_Black">
-        <nominal>0</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1077,7 +1094,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_HKG28_FDE">
-        <nominal>0</nominal>
+        <nominal>3</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1113,8 +1130,28 @@
         <value name="Tier1" />
 		<value name="Tier2"/>
     </type>
+	<type name="AJW_10mmPistol">
+        <nominal>5</nominal>
+        <lifetime>2700</lifetime>
+        <restock>360</restock>
+        <min>0</min>
+        <quantmin>-1</quantmin>
+        <quantmax>-1</quantmax>
+        <cost>100</cost>
+        <flags count_in_cargo="0" count_in_hoarder="0" count_in_map="1" count_in_player="0" crafted="0" deloot="0" />
+        <category name="weapons" />
+        <usage name="Town"/>
+		<usage name="Police" />
+		<usage name="Industrial" />
+		<usage name="Prison" />
+		<usage name="Village"/>
+		<usage name="Hunting"/>
+		<usage name="Farm"/>
+        <value name="Tier1" />
+		<value name="Tier2"/>
+    </type>
     <type name="AJW_HK416_14_Black">
-        <nominal>2</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1129,7 +1166,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_HK416_14_FDE">
-        <nominal>2</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1144,7 +1181,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_HK416_10_Black">
-        <nominal>2</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1159,7 +1196,7 @@
         <value name="Tier4"/>
     </type>
     <type name="AJW_HK416_10_FDE">
-        <nominal>2</nominal>
+        <nominal>5</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1204,7 +1241,7 @@
 		<value name="Tier3"/>
     </type>
     <type name="AJW_SCARH_MCT">
-        <nominal>0</nominal>
+        <nominal>4</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1218,7 +1255,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SCARH_White">
-        <nominal>0</nominal>
+        <nominal>4</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1232,7 +1269,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SCARH_TAN">
-        <nominal>0</nominal>
+        <nominal>4</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1246,7 +1283,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_SCARH_Black">
-        <nominal>0</nominal>
+        <nominal>4</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>0</min>
@@ -1304,7 +1341,7 @@
 		<value name="Tier3"/>
     </type>
     <type name="AJW_GOL_Magnum_Green">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -1318,7 +1355,7 @@
         <value name="Tier4" />
     </type>
     <type name="AJW_AWM_Green">
-        <nominal>0</nominal>
+        <nominal>2</nominal>
         <lifetime>7200</lifetime>
         <restock>7200</restock>
         <min>0</min>
@@ -5493,7 +5530,7 @@
         <value name="Tier2" />
     </type>
     <type name="AJW_Mag_SV98_10Rnd">
-        <nominal>25</nominal>
+        <nominal>35</nominal>
         <lifetime>2700</lifetime>
         <restock>360</restock>
         <min>15</min>
